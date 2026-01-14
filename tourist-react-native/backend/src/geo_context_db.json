@@ -1,0 +1,61 @@
+{
+    "taj_mahal": {
+        "name": "Taj Mahal, Agra",
+        "lat": 27.1751,
+        "lon": 78.0421,
+        "radius_km": 3.0,
+        "common_scams": [
+            "Guides claiming the main ticket counter is closed",
+            "Rickshaw drivers taking you to 'Marble Factories' for commission",
+            "Photographers forcing printed albums on you"
+        ],
+        "safety_rules": [
+            "Prohibited items: Tripods, food, headphones, power banks",
+            "Shoe covers are mandatory on the main mausoleum plinth",
+            "Strict security checks can take 30-60 minutes"
+        ],
+        "cultural_notes": [
+            "This is a tomb; maintain silence inside",
+            "Dress modestly; cover shoulders and knees"
+        ]
+    },
+    "delhi_connaught_place": {
+        "name": "Connaught Place, New Delhi",
+        "lat": 28.6304,
+        "lon": 77.2177,
+        "radius_km": 2.0,
+        "common_scams": [
+            "Poop scam: Someone throws dirt on your shoe to force a shoe shine",
+            "Fake 'Government Tourist Offices' (DTTDC impersonators)",
+            "Touts claiming your hotel burned down or road is closed"
+        ],
+        "safety_rules": [
+            "Pickpocketing is common in the inner circle and subway",
+            "Avoid unregistered touts offering 'cheap' city tours"
+        ],
+        "cultural_notes": [
+            "Tipping is expected at restaurants (10%)",
+            "Public displays of affection are frowned upon"
+        ]
+    },
+    "goa_baga_calangute": {
+        "name": "Baga & Calangute Beach, Goa",
+        "lat": 15.5553,
+        "lon": 73.7517,
+        "radius_km": 5.0,
+        "common_scams": [
+            "Gemstone scam: Selling fake jewels to 'resell' at home",
+            "Scooter rental scams (claiming damage you didn't cause)",
+            "Overpriced spice plantation tours"
+        ],
+        "safety_rules": [
+            "Red Flags mean DO NOT SWIM (strong rip currents)",
+            "Do not buy drugs; police entrapment is common",
+            "No drinking alcohol on the beach sands (fines apply)"
+        ],
+        "cultural_notes": [
+            "Beachwear is for the beach only; cover up in town",
+            "Photography of locals without permission is rude"
+        ]
+    }
+}
